@@ -1,2 +1,2 @@
 # Portfolio
-Describes the portfolio of Sushma Sawant as a Freelance video creator and editor
+Describes the portfolio of Sushma Sawant as a Freelance AI video creator and editor
